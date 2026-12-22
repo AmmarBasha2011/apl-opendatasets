@@ -1,0 +1,20 @@
+{
+  "name": "opendatasets",
+  "package": "opendatasets",
+  "version": "1.0.0",
+  "title": "مكتبة opendatasets للغة APL",
+  "description": "مكتبة opendatasets للغة APL. كلمات عربية للغة APL تلف حزمة opendatasets.",
+  "entry": "opendatasets_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "opendatasets"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opendatasets"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opendatasets"
+}
